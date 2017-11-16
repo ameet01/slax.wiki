@@ -14,7 +14,6 @@
         username: 'user3',
       }
     },
-    
     channels: {
       1: {
         id: 1,
@@ -32,7 +31,6 @@
         description: 'description3',
       }
     },
-
     messages: {
       1: {
         id: 1,
