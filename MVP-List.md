@@ -7,6 +7,7 @@
 * multi-user dm's
 
 ### bonus(throwing out ideas):
+* modals
 * -new skin
 * -giphys
 * -emoji on messages
