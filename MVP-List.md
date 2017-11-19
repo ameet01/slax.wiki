@@ -1,28 +1,28 @@
-### 1. crud
-### 2. readme
-### 3. heroku
-### 4. channels
+### 1. New account creation, login, and guest/demo login.
+### 2. Production README
+### 3. Heroku Integration
+### 4. Channels
 * Users can create, view, and edit channels
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 5. live chat
+### 5. Live Chat
 * Users can chat live with each other using websockets
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 6. direct messages
+### 6. Direct Messages
 * Users can send direct messages to a single person
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 7. multi-user dm's
+### 7. Multi-User Direct Messages
 * Users can send direct messages to multiple people
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### bonus(throwing out ideas):
+### Bonus Ideas:
 * Messages inside messages
 * Modals 
 * New skin
