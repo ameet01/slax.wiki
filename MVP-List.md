@@ -1,19 +1,19 @@
-1. crud
-1. readme
-1. heroku
-1. channels
+## 1. crud
+## 2. readme
+## 3. heroku
+## 4. channels
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-1. live chat
+## 5. live chat
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-1. direct messages
+## 6. direct messages
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-1. multi-user dm's
+## 7. multi-user dm's
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
