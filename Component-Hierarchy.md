@@ -21,22 +21,25 @@
     * Footer
 
 * MainContainer
-    * NavLeft Component
-    * Route: MainView
-        * /channels/:id
+    * MainLeftNav
+         * HeaderContainer
+         * ChannelListContainer
+             * NewChannelForm
+         * DirectMessageContainer
+             * NewDMForm
+         * AboutMe
+    * Route: MainView - /channels/:id
+        * MainHeaderContainer
+            * ChannelHeader
+        * MainChatContainer
+            * ChannelMessagesIndex
+                * ChannelMessageItem
+            * ChannelSideBar (Bonus)
+                * ChannelSideBarHeader
+                * ChannelSideBarUserIndex
+                     * ChannelSideBarUserItem
+        * NewMessageContainer
+            * NewMessageForm
 
-* MainView
-    * MainHeaderContainer
-    * MainChatContainer
-        * ChatList
-        * ChatSideBar
-
-* NavLeft
-    * HeaderContainer
-    * ChannelListContainer
-        * NewChannelForm
-    * DirectMessageContainer
-        * NewDMForm
-    * AboutMe
 
     
