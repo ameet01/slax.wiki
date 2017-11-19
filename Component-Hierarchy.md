@@ -7,9 +7,10 @@
     * AuthRoute
         * SplashPage - "/"
     * AuthRoute
-        * UserForm
-            * /signup
-            * /login
+        * SessionFormContainer - "/signup"
+            * SessionForm
+        * SessionFormContainer - "/login"
+            * SessionForm
     * ProtectedRoute
         * MainContainer
         * /channels/:id
