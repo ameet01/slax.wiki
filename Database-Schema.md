@@ -36,5 +36,6 @@
 | id      | integer | not null, primary key |
 | user_id | integer      | not null, foreign key, indexed |
 | channel_id | integer      |  not null, foreign key, indexed |
+| [user_id, channel_id] | integer      |  unique, indexed together |
 | created_at | datetime      |  not null |
 | updated_at | datetime      |  not null |
