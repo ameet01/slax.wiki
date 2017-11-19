@@ -15,14 +15,14 @@ Welcome to the slack wiki!
 
 | Date        | Task(s)           | 
 | :------------- |:-------------:|
-| Nov 21st, 2017      | Heroku, User-Auth |
-| Nov 22nd, 2017      | User-Auth |
-| Nov 23rd, 2017      | |
-| Nov 24th, 2017      | |
-| Nov 25th, 2017      | |
-| Nov 26th, 2017      | |
-| Nov 27th, 2017      | |
-| Nov 28th, 2017      | |
-| Nov 29th, 2017      | |
-| Nov 30th, 2017      | |
-| Dec 1st, 2017       | |
+| Tue - Nov 21st      | Heroku, User-Auth |
+| Wed - Nov 22nd      | User-Auth |
+| Thu - Nov 23rd      | |
+| Fri - Nov 24th     | |
+| Sat - Nov 25th     | |
+| Sun - Nov 26th     | |
+| Mon - Nov 27th     | |
+| Tue - Nov 28th    | |
+| Wed - Nov 29th    | |
+| Thu - Nov 30th     | |
+| Fri - Dec 1st, 2017       | |
