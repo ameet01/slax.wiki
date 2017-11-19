@@ -54,8 +54,8 @@
       
       errors: {
         session: ['Invalid credentials'],
-        channel: ['Channel name can't be blank'],
-        message: ['Message content can't be blank'
+        channelForm: ['Channel name can't be blank'],
+        messageForm: ['Message content can't be blank'
       },
 
       ui: {
