@@ -5,12 +5,11 @@
 
 * App
     * AuthRoute
-        * SplashPage
-        * /
+        * SplashPage - "/"
     * AuthRoute
         * UserForm
-        * /signup
-        * /login
+            * /signup
+            * /login
     * ProtectedRoute
         * MainContainer
         * /channels/:id
