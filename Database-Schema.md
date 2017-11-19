@@ -1,6 +1,6 @@
 ### Users
 | Column Name   | Data Type     | Details  |
-| :-------------: |:-------------:| :-----:|
+| :------------- |:-------------| :-----|
 | id      | integer | not null, primary key |
 | username      | string     | not null, unique  |
 | password_digest | string      | not null |
@@ -11,7 +11,7 @@
 
 ### Channels
 | Column Name   | Data Type     | Details  |
-| :-----: |:-------------:| :-----:|
+| :------------- |:-------------| :-----|
 | id      | integer | not null, primary key |
 | name      | string     | not null, unique  |
 | description | string      | not null |
@@ -21,7 +21,7 @@
 
 ### Messages
 | Column Name   | Data Type     | Details  |
-| :-----: |:-------------:| :-----:|
+| :------------- |:-------------| :-----|
 | id      | integer | not null, primary key |
 | body      | string     | not null   |
 | user_id | integer      | not null, foreign key, indexed |
@@ -32,7 +32,7 @@
 
 ### Channel Subscriptions
 | Column Name   | Data Type     | Details  |
-| :-----: |:-------------:| :-----:|
+| :------------- |:-------------| :-----|
 | id      | integer | not null, primary key |
 | user_id | integer      | not null, foreign key, indexed |
 | channel_id | integer      |  not null, foreign key, indexed |
