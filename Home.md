@@ -5,7 +5,7 @@ Welcome to the slack wiki!
 **[Heroku Live Link](https://slack-fullstack.herokuapp.com/)**
 
 + [MVP List](mvp-list)
-+ [Database Schema](schema)
++ [Database Schema](database-schema)
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
