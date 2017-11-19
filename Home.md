@@ -2,7 +2,7 @@ Welcome to the slack wiki!
 
 # Slack Proposal
 
-**[Project Heroku Link](https://slack-fullstack.herokuapp.com/)**
+**[Heroku Live Link](https://slack-fullstack.herokuapp.com/)**
 
 + [MVP List](mvp-list)
 + [Schema](schema)
