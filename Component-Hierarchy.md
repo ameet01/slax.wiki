@@ -1,9 +1,16 @@
-### Splash Page
-* Header
+* Root
+    * Provider
+       * HashRouter
+            * App
 
-* Footer
-
-### Session Login
-* Header
-
-* Footer
+* App
+    * AuthRoute
+        * SplashPage
+        * /
+    * AuthRoute
+        * UserForm
+        * /signup
+        * /login
+    * ProtectedRoute
+        * MainContainer
+        * /channels/:id
