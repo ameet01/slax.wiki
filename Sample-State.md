@@ -5,37 +5,35 @@
           1: {
             id: 1,
             username: 'user1',
-            profile_picture_url: ""
+            picture_url: ""
           }
           2: {
             id: 2,
             username: 'user2',
-            profile_picture_url: ""
+            picture_url: ""
           },
           3: {
             id: 3,
             username: 'user3',
-            profile_picture_url: ""
+            picture_url: ""
           }
         },
         channels: {
           1: {
             id: 1,
-            name: 'channel1',
-            description: 'description1',
-            user_ids: [1,2,3]
+            name: 'channel1'
           },
-          2: {
+          2: { //Current Channel
             id: 2,
             name: 'channel2',
             description: 'description2',
-            user_ids: [1,3]
+            user_ids: [1,3],
+            message_ids: [4,5,5,6,7],
+            image_url: ""
           },
           3: {
             id: 3,
-            name: 'channel3',
-            description: 'description3',
-            user_ids: [1]
+            name: 'channel3'
           }
         },
         messages: {
@@ -54,12 +52,23 @@
         }
       },
       
+      errors: {
+        session: ['Invalid credentials'],
+        channel: ['Channel name can't be blank'],
+        message: ['Message content can't be blank'
+      },
+
       ui: {
         loading: true,
-      }
-      
-      errors: {
-        session: ['Invalid credentials']
+        channel: 1
+      },
+
+      session: {
+        currentUser: {
+           id: 2,
+           username: 'user2',
+           image_url: ""
+        }
       }
       
     }
