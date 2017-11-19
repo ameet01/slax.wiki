@@ -30,7 +30,7 @@
 | created_at | datetime      |  not null |
 | updated_at | datetime      |  not null |
 
-### Channel Subscriptinos
+### Channel Subscriptions
 | Column Name   | Data Type     | Details  |
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
