@@ -13,7 +13,7 @@ Welcome to the slack wiki!
 
 ## Implementation Timeline
 
-| Date        | Task(s)           | 
+| Date        | Task          | 
 | :------------- |:-------------|
 | Tue - Nov 21st      | Heroku, User-Auth |
 | Wed - Nov 22nd      | User-Auth |
