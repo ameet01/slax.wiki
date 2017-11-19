@@ -1,6 +1,24 @@
 ## HTML
-*     GET / StaticPagesController#root
+* `GET /` `StaticPagesController#root`
 
 ## API Endpoints
+### users
+* `GET /api/users` - User Search and Displaying Users in Channel
+* `GET /api/users/:id` - Show user information
+* `POST /api/users` - Sign Up
+* `PATCH /api/users/:userid` - Change user information
+
+### session
+* `POST /api/session` - Sign In
+* `DELETE /api/session` - Sign Out
+
+### channels
+* `GET /api/channels` - Display Channel List
+* `GET /api/channels/:id` - Show channel information
+* `POST /api/channels` - Create New Channel
+* `DELETE /api/channels/:id` - Delete Channel
 
 ## Frontend Routes
+* `/` - homepage
+* `/login`
+* `/signup`
