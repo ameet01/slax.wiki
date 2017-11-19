@@ -1,9 +1,9 @@
-* Root
+### Root
     * Provider
        * HashRouter
             * App
 
-* App
+### App
     * AuthRoute
         * SplashPage - "/"
     * AuthRoute
@@ -14,12 +14,12 @@
         * MainContainer
         * /channels/:id
 
-* SplashPage
+### SplashPage
     * Header
     * SessionButtonContainer
     * Footer
 
-* MainContainer
+### MainContainer
     * MainLeftNav
          * HeaderContainer
          * ChannelListContainer
