@@ -26,5 +26,8 @@
 
 ## Frontend Routes
 * `/` - homepage
-* `/login`
-* `/signup`
+* `/login` - Sign In Page
+* `/signup` - Sign Up Page
+* `/channels/:channel_id` - Channel Display Page
+* `/channels/:channel_id/info` - Channel Display Page with Channel Info Sidebar
+
