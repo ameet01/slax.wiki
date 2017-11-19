@@ -17,6 +17,12 @@
 * `GET /api/channels/:id` - Show channel information
 * `POST /api/channels` - Create New Channel
 * `DELETE /api/channels/:id` - Delete Channel
+* `PATCH /api/channels/:id` - Update Channel
+
+### messages
+* `POST /api/messages` - Create New Message
+* `PATCH /api/messages/:id` - Edit New Message
+* `DELETE /api/messages` - Delete Message
 
 ## Frontend Routes
 * `/` - homepage
