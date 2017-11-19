@@ -24,6 +24,7 @@
 
 ### Bonus Ideas:
 * Messages inside messages
+* Change user profile picture
 * Modals 
 * New skin
 * Text that scrolls up like on the main page at Evernote.com
