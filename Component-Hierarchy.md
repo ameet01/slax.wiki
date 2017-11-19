@@ -18,17 +18,11 @@
 ### SplashPage
     * Header
     * SessionButtonContainer
+    * VideoBackdrop
     * Footer
 
 ### MainContainer
-    * MainLeftNav
-         * HeaderContainer
-         * ChannelListContainer
-             * NewChannelForm
-         * DirectMessageContainer
-             * NewDMForm
-         * AboutMe
-    * Route: MainView - /channels/:id
+    * Route: {MainView} - "/channels/:id"
         * MainHeaderContainer
             * ChannelHeader
         * MainChatContainer
@@ -38,8 +32,19 @@
                 * ChannelSideBarHeader
                 * ChannelSideBarUserIndex
                      * ChannelSideBarUserItem
-        * NewMessageContainer
-            * NewMessageForm
+        * NewMessageForm
+    * MainLeftNav
+         * HeaderContainer
+         * ChannelListContainer
+             * ChannelList
+                  * ChannelListItem
+             * NewChannelForm
+         * DirectMessageContainer
+             * DirectMessageList
+                  * DirectMessageListItem
+             * NewDMForm
+         * AboutMe
+
 
 
     
