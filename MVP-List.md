@@ -26,6 +26,7 @@
 * Messages inside messages
 * Modals 
 * New skin
+* Text that scrolls up like on the main page at Evernote.com
 * Giphys
 * Emoji on messages
 * User/channel search
