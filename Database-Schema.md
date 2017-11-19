@@ -1,5 +1,3 @@
-Database Schema
-
 ### Users
 | Column Name   | Data Type     | Details  |
 | ------------- |:-------------:| -----:|
@@ -8,3 +6,34 @@ Database Schema
 | password_digest | string      | not null |
 | image_url | string      |  not null |
 | session_token | string      |  not null |
+| created_at | datetime      |  not null |
+| updated_at | datetime      |  not null |
+
+### Channels
+| Column Name   | Data Type     | Details  |
+| ------------- |:-------------:| -----:|
+| id      | integer | not null, primary key |
+| name      | string     | not null, unique  |
+| description | string      | not null |
+| image_url | string      |  not null |
+| created_at | datetime      |  not null |
+| updated_at | datetime      |  not null |
+
+### Messages
+| Column Name   | Data Type     | Details  |
+| ------------- |:-------------:| -----:|
+| id      | integer | not null, primary key |
+| body      | string     | not null   |
+| user_id | integer      | not null, foreign key, indexed |
+| channel_id | integer      |  not null, foreign key, indexed |
+| created_at | datetime      |  not null |
+| updated_at | datetime      |  not null |
+
+### Channel Subscriptinos
+| Column Name   | Data Type     | Details  |
+| ------------- |:-------------:| -----:|
+| id      | integer | not null, primary key |
+| user_id | integer      | not null, foreign key, indexed |
+| channel_id | integer      |  not null, foreign key, indexed |
+| created_at | datetime      |  not null |
+| updated_at | datetime      |  not null |
