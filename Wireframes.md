@@ -1,7 +1,7 @@
 ### Splash Page
 ![Splash Page](https://i.imgur.com/p1apBCF.png)
 
-### SignUp/Login Page
+### New User/Login Page
 ![SignUp/Login Page](https://i.imgur.com/mdDtBw6.png)
 
 ### Channel Page
