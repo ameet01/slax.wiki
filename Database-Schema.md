@@ -2,12 +2,16 @@
 | Column Name   | Data Type     | Details  |
 | :------------- |:-------------| :-----|
 | id      | integer | not null, primary key |
-| username      | string     | not null, unique  |
+| username      | string     | not null, unique, indexed  |
 | password_digest | string      | not null |
 | image_url | string      |  not null |
-| session_token | string      |  not null |
+| session_token | string      |  not null, indexed |
 | created_at | datetime      |  not null |
 | updated_at | datetime      |  not null |
+
+has_many :messages
+has_many :channels
+   through :subscriptions
 
 ### Channels
 | Column Name   | Data Type     | Details  |
@@ -18,6 +22,10 @@
 | image_url | string      |  not null |
 | created_at | datetime      |  not null |
 | updated_at | datetime      |  not null |
+
+has_many :messages
+has_many :users
+      through :subscriptions
 
 ### Messages
 | Column Name   | Data Type     | Details  |
@@ -30,6 +38,9 @@
 | created_at | datetime      |  not null |
 | updated_at | datetime      |  not null |
 
+belongs_to :user
+belongs_to :channel
+
 ### Channel Subscriptions
 | Column Name   | Data Type     | Details  |
 | :------------- |:-------------| :-----|
@@ -39,3 +50,6 @@
 | [user_id, channel_id] | integer      |  unique, indexed together |
 | created_at | datetime      |  not null |
 | updated_at | datetime      |  not null |
+
+belongs_to :user
+belongs_to :channel
