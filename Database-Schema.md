@@ -25,7 +25,7 @@
 
 * `has_many :messages`
 * `has_many :users`
-*       `through :subscriptions`
+    *   `through :subscriptions`
 
 ### Messages
 | Column Name   | Data Type     | Details  |
