@@ -9,9 +9,9 @@
 | created_at | datetime      |  not null |
 | updated_at | datetime      |  not null |
 
-has_many :messages
-has_many :channels
-   through :subscriptions
+* `has_many :messages`
+* `has_many :channels`
+    *    `through :subscriptions`
 
 ### Channels
 | Column Name   | Data Type     | Details  |
@@ -23,9 +23,9 @@ has_many :channels
 | created_at | datetime      |  not null |
 | updated_at | datetime      |  not null |
 
-has_many :messages
-has_many :users
-      through :subscriptions
+* `has_many :messages`
+* `has_many :users`
+*       `through :subscriptions`
 
 ### Messages
 | Column Name   | Data Type     | Details  |
@@ -38,8 +38,8 @@ has_many :users
 | created_at | datetime      |  not null |
 | updated_at | datetime      |  not null |
 
-belongs_to :user
-belongs_to :channel
+* `belongs_to :user`
+* `belongs_to :channel`
 
 ### Channel Subscriptions
 | Column Name   | Data Type     | Details  |
@@ -51,5 +51,5 @@ belongs_to :channel
 | created_at | datetime      |  not null |
 | updated_at | datetime      |  not null |
 
-belongs_to :user
-belongs_to :channel
+* `belongs_to :user`
+* `belongs_to :channel`
