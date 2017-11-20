@@ -10,5 +10,5 @@
 ### New Direct Message (Modal)
 ![New Direct Message](https://i.imgur.com/e0NjO2U.png)
 
-### New Channel (Mode)
-![New Channel](https://i.imgur.com/2jCVBKo.png)
+### New Channel (Modal)
+![New Channel](https://i.imgur.com/qHNhsKM.png)
