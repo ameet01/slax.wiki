@@ -20,6 +20,7 @@
 | name      | string     | not null, unique  |
 | description | string      | not null |
 | image_url | string      |  not null |
+| is_dm | boolean      |  inclusion: [true, false] |
 | created_at | datetime      |  not null |
 | updated_at | datetime      |  not null |
 
