@@ -64,9 +64,7 @@
 
       session: {
         currentUser: {
-           id: 2,
-           username: 'user2',
-           image_url: ""
+           id: 2
         }
       }
       
