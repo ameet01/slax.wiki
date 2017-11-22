@@ -22,7 +22,7 @@ Welcome to the slack wiki!
 | Sat - Nov 25th     | Live Chat |
 | Sun - Nov 26th     | Live Chat |
 | Mon - Nov 27th     | Direct Messages |
-| Tue - Nov 28th    | Multiple People DMs |
-| Wed - Nov 29th    | Bonus |
-| Thu - Nov 30th     | Bonus |
+| Tue - Nov 28th    | Direct Messages |
+| Wed - Nov 29th    | Group Direct Messages |
+| Thu - Nov 30th     | Fine Tune Styling |
 | Fri - Dec 1st, 2017       | Fine-tune + bonus |
