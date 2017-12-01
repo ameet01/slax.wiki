@@ -2,7 +2,7 @@ Welcome to the slack wiki!
 
 # Slack Proposal
 
-**[Heroku Live Link](http://slax.us)**
+**[Live Link](http://slax.us)**
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
